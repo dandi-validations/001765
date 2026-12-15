@@ -1,0 +1,109 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-15 02:33:50,011 [    INFO] Validating 76 files
+2026-12-15 02:33:50,832 [    INFO] [1/76] dataset_description.json: 15 issues
+2026-12-15 02:33:50,889 [ WARNING] No BIDS reference root provided.
+2026-12-15 02:33:50,889 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-15 02:33:50,918 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-15 02:33:50,919 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-15 02:33:50,926 [    INFO] [2/76] README.md: OK
+2026-12-15 02:33:50,972 [    INFO] [3/76] sourcedata/participants.tsv: OK
+2026-12-15 02:33:51,016 [    INFO] [4/76] sourcedata/dataset_description.json: OK
+2026-12-15 02:33:51,061 [    INFO] [5/76] sourcedata/participants.json: OK
+2026-12-15 02:33:51,107 [    INFO] [6/76] sourcedata/README.md: OK
+2026-12-15 02:33:51,154 [    INFO] [7/76] sourcedata/probes/PRB_1_4_0480_1_C.json: OK
+2026-12-15 02:33:51,199 [    INFO] [8/76] derivatives/kilosort4-4.1.3/dataset_description.json: OK
+2026-12-15 02:33:51,244 [    INFO] [9/76] derivatives/kilosort4-4.1.3/README.md: OK
+2026-12-15 02:33:51,289 [    INFO] [10/76] derivatives/bombcell-0.72/dataset_description.json: OK
+2026-12-15 02:33:51,333 [    INFO] [11/76] derivatives/bombcell-0.72/README.md: OK
+2026-12-15 02:33:51,378 [    INFO] [12/76] sourcedata/sub-NP05/ecephys/sub-NP05_channels.json: OK
+2026-12-15 02:33:51,424 [    INFO] [13/76] sourcedata/sub-NP05/ecephys/sub-NP05_channels.tsv: OK
+2026-12-15 02:33:51,469 [    INFO] [14/76] sourcedata/sub-NP05/ecephys/sub-NP05_space-PaxinosWatson_electrodes.tsv: OK
+2026-12-15 02:33:51,512 [    INFO] [15/76] sourcedata/sub-NP05/ecephys/sub-NP05_probes.json: OK
+2026-12-15 02:33:51,556 [    INFO] [16/76] sourcedata/sub-NP05/ecephys/sub-NP05_space-PaxinosWatson_coordsystem.json: OK
+2026-12-15 02:33:51,599 [    INFO] [17/76] sourcedata/sub-NP05/ecephys/sub-NP05_ecephys.json: OK
+2026-12-15 02:33:51,643 [    INFO] [18/76] sourcedata/sub-NP05/ecephys/sub-NP05_space-PaxinosWatson_electrodes.json: OK
+2026-12-15 02:33:54,922 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:33:56,185 [    INFO] [19/76] sourcedata/sub-NP05/ecephys/sub-NP05_ecephys.nwb: OK
+2026-12-15 02:33:56,230 [    INFO] [20/76] sourcedata/sub-NP05/ecephys/sub-NP05_probes.tsv: OK
+2026-12-15 02:33:56,277 [    INFO] [21/76] sourcedata/sub-NP07/ecephys/sub-NP07_probes.tsv: OK
+2026-12-15 02:33:56,320 [    INFO] [22/76] sourcedata/sub-NP07/ecephys/sub-NP07_channels.tsv: OK
+2026-12-15 02:33:56,363 [    INFO] [23/76] sourcedata/sub-NP07/ecephys/sub-NP07_probes.json: OK
+2026-12-15 02:34:00,566 [    INFO] [24/76] sourcedata/sub-NP07/ecephys/sub-NP07_ecephys.nwb: OK
+2026-12-15 02:34:00,613 [    INFO] [25/76] sourcedata/sub-NP07/ecephys/sub-NP07_channels.json: OK
+2026-12-15 02:34:00,658 [    INFO] [26/76] sourcedata/sub-NP07/ecephys/sub-NP07_ecephys.json: OK
+2026-12-15 02:34:00,702 [    INFO] [27/76] sourcedata/sub-NP07/ecephys/sub-NP07_space-PaxinosWatson_coordsystem.json: OK
+2026-12-15 02:34:00,744 [    INFO] [28/76] sourcedata/sub-NP07/ecephys/sub-NP07_space-PaxinosWatson_electrodes.json: OK
+2026-12-15 02:34:00,787 [    INFO] [29/76] sourcedata/sub-NP07/ecephys/sub-NP07_space-PaxinosWatson_electrodes.tsv: OK
+2026-12-15 02:34:00,832 [    INFO] [30/76] sourcedata/sub-NP01/ecephys/sub-NP01_space-PaxinosWatson_electrodes.json: OK
+2026-12-15 02:34:00,875 [    INFO] [31/76] sourcedata/sub-NP01/ecephys/sub-NP01_probes.tsv: OK
+2026-12-15 02:34:00,918 [    INFO] [32/76] sourcedata/sub-NP01/ecephys/sub-NP01_probes.json: OK
+2026-12-15 02:34:00,961 [    INFO] [33/76] sourcedata/sub-NP01/ecephys/sub-NP01_ecephys.json: OK
+2026-12-15 02:34:01,004 [    INFO] [34/76] sourcedata/sub-NP01/ecephys/sub-NP01_space-PaxinosWatson_coordsystem.json: OK
+2026-12-15 02:34:04,946 [    INFO] [35/76] sourcedata/sub-NP01/ecephys/sub-NP01_ecephys.nwb: OK
+2026-12-15 02:34:04,992 [    INFO] [36/76] sourcedata/sub-NP01/ecephys/sub-NP01_channels.tsv: OK
+2026-12-15 02:34:05,037 [    INFO] [37/76] sourcedata/sub-NP01/ecephys/sub-NP01_channels.json: OK
+2026-12-15 02:34:05,085 [    INFO] [38/76] sourcedata/sub-NP01/ecephys/sub-NP01_space-PaxinosWatson_electrodes.tsv: OK
+2026-12-15 02:34:05,130 [    INFO] [39/76] sourcedata/sub-NP04/ecephys/sub-NP04_probes.tsv: OK
+2026-12-15 02:34:05,173 [    INFO] [40/76] sourcedata/sub-NP04/ecephys/sub-NP04_space-PaxinosWatson_electrodes.tsv: OK
+2026-12-15 02:34:05,217 [    INFO] [41/76] sourcedata/sub-NP04/ecephys/sub-NP04_channels.tsv: OK
+2026-12-15 02:34:05,261 [    INFO] [42/76] sourcedata/sub-NP04/ecephys/sub-NP04_probes.json: OK
+2026-12-15 02:34:05,302 [    INFO] [43/76] sourcedata/sub-NP04/ecephys/sub-NP04_space-PaxinosWatson_coordsystem.json: OK
+2026-12-15 02:34:05,345 [    INFO] [44/76] sourcedata/sub-NP04/ecephys/sub-NP04_space-PaxinosWatson_electrodes.json: OK
+2026-12-15 02:34:10,288 [    INFO] [45/76] sourcedata/sub-NP04/ecephys/sub-NP04_ecephys.nwb: OK
+2026-12-15 02:34:10,335 [    INFO] [46/76] sourcedata/sub-NP04/ecephys/sub-NP04_ecephys.json: OK
+2026-12-15 02:34:10,382 [    INFO] [47/76] sourcedata/sub-NP04/ecephys/sub-NP04_channels.json: OK
+2026-12-15 02:34:10,427 [    INFO] [48/76] sourcedata/sub-NP03/ecephys/sub-NP03_probes.tsv: OK
+2026-12-15 02:34:10,473 [    INFO] [49/76] sourcedata/sub-NP03/ecephys/sub-NP03_channels.json: OK
+2026-12-15 02:34:10,516 [    INFO] [50/76] sourcedata/sub-NP03/ecephys/sub-NP03_channels.tsv: OK
+2026-12-15 02:34:10,558 [    INFO] [51/76] sourcedata/sub-NP03/ecephys/sub-NP03_space-PaxinosWatson_electrodes.json: OK
+2026-12-15 02:34:10,602 [    INFO] [52/76] sourcedata/sub-NP03/ecephys/sub-NP03_ecephys.json: OK
+2026-12-15 02:34:10,644 [    INFO] [53/76] sourcedata/sub-NP03/ecephys/sub-NP03_space-PaxinosWatson_coordsystem.json: OK
+2026-12-15 02:34:10,687 [    INFO] [54/76] sourcedata/sub-NP03/ecephys/sub-NP03_probes.json: OK
+2026-12-15 02:34:14,730 [    INFO] [55/76] sourcedata/sub-NP03/ecephys/sub-NP03_ecephys.nwb: OK
+2026-12-15 02:34:14,777 [    INFO] [56/76] sourcedata/sub-NP03/ecephys/sub-NP03_space-PaxinosWatson_electrodes.tsv: OK
+2026-12-15 02:34:14,821 [    INFO] [57/76] sourcedata/sub-NP06/ecephys/sub-NP06_space-PaxinosWatson_electrodes.json: OK
+2026-12-15 02:34:14,865 [    INFO] [58/76] sourcedata/sub-NP06/ecephys/sub-NP06_channels.tsv: OK
+2026-12-15 02:34:14,912 [    INFO] [59/76] sourcedata/sub-NP06/ecephys/sub-NP06_probes.tsv: OK
+2026-12-15 02:34:14,959 [    INFO] [60/76] sourcedata/sub-NP06/ecephys/sub-NP06_space-PaxinosWatson_coordsystem.json: OK
+2026-12-15 02:34:15,002 [    INFO] [61/76] sourcedata/sub-NP06/ecephys/sub-NP06_ecephys.json: OK
+2026-12-15 02:34:18,647 [    INFO] [62/76] sourcedata/sub-NP06/ecephys/sub-NP06_ecephys.nwb: OK
+2026-12-15 02:34:18,693 [    INFO] [63/76] sourcedata/sub-NP06/ecephys/sub-NP06_probes.json: OK
+2026-12-15 02:34:18,739 [    INFO] [64/76] sourcedata/sub-NP06/ecephys/sub-NP06_channels.json: OK
+2026-12-15 02:34:18,784 [    INFO] [65/76] sourcedata/sub-NP06/ecephys/sub-NP06_space-PaxinosWatson_electrodes.tsv: OK
+2026-12-15 02:34:18,828 [    INFO] [66/76] sourcedata/sub-NP02/ecephys/sub-NP02_channels.json: OK
+2026-12-15 02:34:18,871 [    INFO] [67/76] sourcedata/sub-NP02/ecephys/sub-NP02_space-PaxinosWatson_electrodes.tsv: OK
+2026-12-15 02:34:18,914 [    INFO] [68/76] sourcedata/sub-NP02/ecephys/sub-NP02_probes.json: OK
+2026-12-15 02:34:18,955 [    INFO] [69/76] sourcedata/sub-NP02/ecephys/sub-NP02_ecephys.json: OK
+2026-12-15 02:34:18,999 [    INFO] [70/76] sourcedata/sub-NP02/ecephys/sub-NP02_space-PaxinosWatson_electrodes.json: OK
+2026-12-15 02:34:19,044 [    INFO] [71/76] sourcedata/sub-NP02/ecephys/sub-NP02_probes.tsv: OK
+2026-12-15 02:34:19,087 [    INFO] [72/76] sourcedata/sub-NP02/ecephys/sub-NP02_space-PaxinosWatson_coordsystem.json: OK
+2026-12-15 02:34:19,129 [    INFO] [73/76] sourcedata/sub-NP02/ecephys/sub-NP02_channels.tsv: OK
+2026-12-15 02:34:22,985 [    INFO] [74/76] sourcedata/sub-NP02/ecephys/sub-NP02_ecephys.nwb: OK
+2026-12-15 02:34:35,770 [    INFO] [75/76] derivatives/kilosort4-4.1.3/sub-NP06/ses-20250910/sub-NP06_ses-20250910_ecephys.nwb: 1 issue
+2026-12-15 02:34:38,512 [    INFO] [76/76] derivatives/bombcell-0.72/sub-NP06/ses-20250910/sub-NP06_ses-20250910_ecephys.nwb: 1 issue
+2026-12-15 02:34:38,514 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 93
+By severity:
+  ERROR: 6
+  WARNING: 1
+  HINT: 10
+  INFO: 76
+By validator:
+  dandi: 77
+  bids-validator-deno: 14
+  nwbinspector: 2
+By standard:
+  DANDI-LAYOUT: 77
+  BIDS: 14
+  N/A: 2
+2026-12-15 02:34:38,514 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.33.48Z-4090.log
+2026-12-15 02:34:39,175 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.34.39Z-8714.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 

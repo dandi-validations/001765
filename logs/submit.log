@@ -1,0 +1,263 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-15T02:33:43+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-15T02:33:43+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001765 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001765 --output ./derivatives bash './code/run.sh' '.' '001765' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001765/draft/dandiset.yaml?versionId=cT7MH9q.TNI8Pbvo1R7TQ_.jsOmd867s'"...
+2026-12-15T02:33:43+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001765 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/participants.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/probes/PRB_1_4_0480_1_C.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP02/ecephys/sub-NP02_probes.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP02/ecephys/sub-NP02_probes.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP06/ecephys/sub-NP06_probes.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP06/ecephys/sub-NP06_probes.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP02/ecephys/sub-NP02_space-PaxinosWatson_electrodes.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP02/ecephys/sub-NP02_space-PaxinosWatson_coordsystem.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP06/ecephys/sub-NP06_space-PaxinosWatson_coordsystem.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP06/ecephys/sub-NP06_space-PaxinosWatson_electrodes.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP06/ecephys/sub-NP06_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP02/ecephys/sub-NP02_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP01/ecephys/sub-NP01_probes.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP01/ecephys/sub-NP01_probes.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP01/ecephys/sub-NP01_space-PaxinosWatson_coordsystem.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP01/ecephys/sub-NP01_space-PaxinosWatson_electrodes.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP01/ecephys/sub-NP01_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP03/ecephys/sub-NP03_probes.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP03/ecephys/sub-NP03_probes.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP03/ecephys/sub-NP03_space-PaxinosWatson_coordsystem.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP03/ecephys/sub-NP03_space-PaxinosWatson_electrodes.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP03/ecephys/sub-NP03_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP05/ecephys/sub-NP05_probes.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP05/ecephys/sub-NP05_space-PaxinosWatson_coordsystem.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP05/ecephys/sub-NP05_space-PaxinosWatson_electrodes.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP05/ecephys/sub-NP05_probes.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP05/ecephys/sub-NP05_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP04/ecephys/sub-NP04_probes.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP04/ecephys/sub-NP04_space-PaxinosWatson_coordsystem.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP04/ecephys/sub-NP04_probes.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP04/ecephys/sub-NP04_space-PaxinosWatson_electrodes.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP04/ecephys/sub-NP04_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/participants.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP07/ecephys/sub-NP07_probes.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP07/ecephys/sub-NP07_space-PaxinosWatson_coordsystem.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP07/ecephys/sub-NP07_probes.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP07/ecephys/sub-NP07_space-PaxinosWatson_electrodes.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP07/ecephys/sub-NP07_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/derivatives/bombcell-0.72/README.md (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/derivatives/kilosort4-4.1.3/README.md (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/derivatives/bombcell-0.72/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/README.md (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP01/ecephys/sub-NP01_channels.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/README.md (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/derivatives/kilosort4-4.1.3/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP01/ecephys/sub-NP01_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP02/ecephys/sub-NP02_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP01/ecephys/sub-NP01_space-PaxinosWatson_electrodes.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP02/ecephys/sub-NP02_channels.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP03/ecephys/sub-NP03_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP02/ecephys/sub-NP02_space-PaxinosWatson_electrodes.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP03/ecephys/sub-NP03_channels.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP04/ecephys/sub-NP04_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP03/ecephys/sub-NP03_space-PaxinosWatson_electrodes.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP04/ecephys/sub-NP04_channels.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP05/ecephys/sub-NP05_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP04/ecephys/sub-NP04_space-PaxinosWatson_electrodes.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP05/ecephys/sub-NP05_channels.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP05/ecephys/sub-NP05_space-PaxinosWatson_electrodes.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP06/ecephys/sub-NP06_channels.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP06/ecephys/sub-NP06_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP07/ecephys/sub-NP07_channels.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP07/ecephys/sub-NP07_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP06/ecephys/sub-NP06_space-PaxinosWatson_electrodes.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP07/ecephys/sub-NP07_space-PaxinosWatson_electrodes.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/derivatives/bombcell-0.72/sub-NP06/ses-20250910/sub-NP06_ses-20250910_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/derivatives/kilosort4-4.1.3/sub-NP06/ses-20250910/sub-NP06_ses-20250910_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP05/ecephys/sub-NP05_ecephys.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP04/ecephys/sub-NP04_ecephys.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP03/ecephys/sub-NP03_ecephys.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP01/ecephys/sub-NP01_ecephys.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP02/ecephys/sub-NP02_ecephys.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP06/ecephys/sub-NP06_ecephys.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001765/sourcedata/sub-NP07/ecephys/sub-NP07_ecephys.json (file) [registered URL]
+action summary:
+  fromkey (ok: 76)
+Registered 76 of 76 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001765 (--missing-file-content=stream, -J 8) ===
+2026-12-15 02:33:50,011 [    INFO] Validating 76 files
+2026-12-15 02:33:50,832 [    INFO] [1/76] dataset_description.json: 15 issues
+2026-12-15 02:33:50,889 [ WARNING] No BIDS reference root provided.
+2026-12-15 02:33:50,889 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-15 02:33:50,918 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-15 02:33:50,919 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-15 02:33:50,926 [    INFO] [2/76] README.md: OK
+2026-12-15 02:33:50,972 [    INFO] [3/76] sourcedata/participants.tsv: OK
+2026-12-15 02:33:51,016 [    INFO] [4/76] sourcedata/dataset_description.json: OK
+2026-12-15 02:33:51,061 [    INFO] [5/76] sourcedata/participants.json: OK
+2026-12-15 02:33:51,107 [    INFO] [6/76] sourcedata/README.md: OK
+2026-12-15 02:33:51,154 [    INFO] [7/76] sourcedata/probes/PRB_1_4_0480_1_C.json: OK
+2026-12-15 02:33:51,199 [    INFO] [8/76] derivatives/kilosort4-4.1.3/dataset_description.json: OK
+2026-12-15 02:33:51,244 [    INFO] [9/76] derivatives/kilosort4-4.1.3/README.md: OK
+2026-12-15 02:33:51,289 [    INFO] [10/76] derivatives/bombcell-0.72/dataset_description.json: OK
+2026-12-15 02:33:51,333 [    INFO] [11/76] derivatives/bombcell-0.72/README.md: OK
+2026-12-15 02:33:51,378 [    INFO] [12/76] sourcedata/sub-NP05/ecephys/sub-NP05_channels.json: OK
+2026-12-15 02:33:51,424 [    INFO] [13/76] sourcedata/sub-NP05/ecephys/sub-NP05_channels.tsv: OK
+2026-12-15 02:33:51,469 [    INFO] [14/76] sourcedata/sub-NP05/ecephys/sub-NP05_space-PaxinosWatson_electrodes.tsv: OK
+2026-12-15 02:33:51,512 [    INFO] [15/76] sourcedata/sub-NP05/ecephys/sub-NP05_probes.json: OK
+2026-12-15 02:33:51,556 [    INFO] [16/76] sourcedata/sub-NP05/ecephys/sub-NP05_space-PaxinosWatson_coordsystem.json: OK
+2026-12-15 02:33:51,599 [    INFO] [17/76] sourcedata/sub-NP05/ecephys/sub-NP05_ecephys.json: OK
+2026-12-15 02:33:51,643 [    INFO] [18/76] sourcedata/sub-NP05/ecephys/sub-NP05_space-PaxinosWatson_electrodes.json: OK
+2026-12-15 02:33:54,922 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:33:56,185 [    INFO] [19/76] sourcedata/sub-NP05/ecephys/sub-NP05_ecephys.nwb: OK
+2026-12-15 02:33:56,230 [    INFO] [20/76] sourcedata/sub-NP05/ecephys/sub-NP05_probes.tsv: OK
+2026-12-15 02:33:56,277 [    INFO] [21/76] sourcedata/sub-NP07/ecephys/sub-NP07_probes.tsv: OK
+2026-12-15 02:33:56,320 [    INFO] [22/76] sourcedata/sub-NP07/ecephys/sub-NP07_channels.tsv: OK
+2026-12-15 02:33:56,363 [    INFO] [23/76] sourcedata/sub-NP07/ecephys/sub-NP07_probes.json: OK
+2026-12-15 02:34:00,566 [    INFO] [24/76] sourcedata/sub-NP07/ecephys/sub-NP07_ecephys.nwb: OK
+2026-12-15 02:34:00,613 [    INFO] [25/76] sourcedata/sub-NP07/ecephys/sub-NP07_channels.json: OK
+2026-12-15 02:34:00,658 [    INFO] [26/76] sourcedata/sub-NP07/ecephys/sub-NP07_ecephys.json: OK
+2026-12-15 02:34:00,702 [    INFO] [27/76] sourcedata/sub-NP07/ecephys/sub-NP07_space-PaxinosWatson_coordsystem.json: OK
+2026-12-15 02:34:00,744 [    INFO] [28/76] sourcedata/sub-NP07/ecephys/sub-NP07_space-PaxinosWatson_electrodes.json: OK
+2026-12-15 02:34:00,787 [    INFO] [29/76] sourcedata/sub-NP07/ecephys/sub-NP07_space-PaxinosWatson_electrodes.tsv: OK
+2026-12-15 02:34:00,832 [    INFO] [30/76] sourcedata/sub-NP01/ecephys/sub-NP01_space-PaxinosWatson_electrodes.json: OK
+2026-12-15 02:34:00,875 [    INFO] [31/76] sourcedata/sub-NP01/ecephys/sub-NP01_probes.tsv: OK
+2026-12-15 02:34:00,918 [    INFO] [32/76] sourcedata/sub-NP01/ecephys/sub-NP01_probes.json: OK
+2026-12-15 02:34:00,961 [    INFO] [33/76] sourcedata/sub-NP01/ecephys/sub-NP01_ecephys.json: OK
+2026-12-15 02:34:01,004 [    INFO] [34/76] sourcedata/sub-NP01/ecephys/sub-NP01_space-PaxinosWatson_coordsystem.json: OK
+2026-12-15 02:34:04,946 [    INFO] [35/76] sourcedata/sub-NP01/ecephys/sub-NP01_ecephys.nwb: OK
+2026-12-15 02:34:04,992 [    INFO] [36/76] sourcedata/sub-NP01/ecephys/sub-NP01_channels.tsv: OK
+2026-12-15 02:34:05,037 [    INFO] [37/76] sourcedata/sub-NP01/ecephys/sub-NP01_channels.json: OK
+2026-12-15 02:34:05,085 [    INFO] [38/76] sourcedata/sub-NP01/ecephys/sub-NP01_space-PaxinosWatson_electrodes.tsv: OK
+2026-12-15 02:34:05,130 [    INFO] [39/76] sourcedata/sub-NP04/ecephys/sub-NP04_probes.tsv: OK
+2026-12-15 02:34:05,173 [    INFO] [40/76] sourcedata/sub-NP04/ecephys/sub-NP04_space-PaxinosWatson_electrodes.tsv: OK
+2026-12-15 02:34:05,217 [    INFO] [41/76] sourcedata/sub-NP04/ecephys/sub-NP04_channels.tsv: OK
+2026-12-15 02:34:05,261 [    INFO] [42/76] sourcedata/sub-NP04/ecephys/sub-NP04_probes.json: OK
+2026-12-15 02:34:05,302 [    INFO] [43/76] sourcedata/sub-NP04/ecephys/sub-NP04_space-PaxinosWatson_coordsystem.json: OK
+2026-12-15 02:34:05,345 [    INFO] [44/76] sourcedata/sub-NP04/ecephys/sub-NP04_space-PaxinosWatson_electrodes.json: OK
+2026-12-15 02:34:10,288 [    INFO] [45/76] sourcedata/sub-NP04/ecephys/sub-NP04_ecephys.nwb: OK
+2026-12-15 02:34:10,335 [    INFO] [46/76] sourcedata/sub-NP04/ecephys/sub-NP04_ecephys.json: OK
+2026-12-15 02:34:10,382 [    INFO] [47/76] sourcedata/sub-NP04/ecephys/sub-NP04_channels.json: OK
+2026-12-15 02:34:10,427 [    INFO] [48/76] sourcedata/sub-NP03/ecephys/sub-NP03_probes.tsv: OK
+2026-12-15 02:34:10,473 [    INFO] [49/76] sourcedata/sub-NP03/ecephys/sub-NP03_channels.json: OK
+2026-12-15 02:34:10,516 [    INFO] [50/76] sourcedata/sub-NP03/ecephys/sub-NP03_channels.tsv: OK
+2026-12-15 02:34:10,558 [    INFO] [51/76] sourcedata/sub-NP03/ecephys/sub-NP03_space-PaxinosWatson_electrodes.json: OK
+2026-12-15 02:34:10,602 [    INFO] [52/76] sourcedata/sub-NP03/ecephys/sub-NP03_ecephys.json: OK
+2026-12-15 02:34:10,644 [    INFO] [53/76] sourcedata/sub-NP03/ecephys/sub-NP03_space-PaxinosWatson_coordsystem.json: OK
+2026-12-15 02:34:10,687 [    INFO] [54/76] sourcedata/sub-NP03/ecephys/sub-NP03_probes.json: OK
+2026-12-15 02:34:14,730 [    INFO] [55/76] sourcedata/sub-NP03/ecephys/sub-NP03_ecephys.nwb: OK
+2026-12-15 02:34:14,777 [    INFO] [56/76] sourcedata/sub-NP03/ecephys/sub-NP03_space-PaxinosWatson_electrodes.tsv: OK
+2026-12-15 02:34:14,821 [    INFO] [57/76] sourcedata/sub-NP06/ecephys/sub-NP06_space-PaxinosWatson_electrodes.json: OK
+2026-12-15 02:34:14,865 [    INFO] [58/76] sourcedata/sub-NP06/ecephys/sub-NP06_channels.tsv: OK
+2026-12-15 02:34:14,912 [    INFO] [59/76] sourcedata/sub-NP06/ecephys/sub-NP06_probes.tsv: OK
+2026-12-15 02:34:14,959 [    INFO] [60/76] sourcedata/sub-NP06/ecephys/sub-NP06_space-PaxinosWatson_coordsystem.json: OK
+2026-12-15 02:34:15,002 [    INFO] [61/76] sourcedata/sub-NP06/ecephys/sub-NP06_ecephys.json: OK
+2026-12-15 02:34:18,647 [    INFO] [62/76] sourcedata/sub-NP06/ecephys/sub-NP06_ecephys.nwb: OK
+2026-12-15 02:34:18,693 [    INFO] [63/76] sourcedata/sub-NP06/ecephys/sub-NP06_probes.json: OK
+2026-12-15 02:34:18,739 [    INFO] [64/76] sourcedata/sub-NP06/ecephys/sub-NP06_channels.json: OK
+2026-12-15 02:34:18,784 [    INFO] [65/76] sourcedata/sub-NP06/ecephys/sub-NP06_space-PaxinosWatson_electrodes.tsv: OK
+2026-12-15 02:34:18,828 [    INFO] [66/76] sourcedata/sub-NP02/ecephys/sub-NP02_channels.json: OK
+2026-12-15 02:34:18,871 [    INFO] [67/76] sourcedata/sub-NP02/ecephys/sub-NP02_space-PaxinosWatson_electrodes.tsv: OK
+2026-12-15 02:34:18,914 [    INFO] [68/76] sourcedata/sub-NP02/ecephys/sub-NP02_probes.json: OK
+2026-12-15 02:34:18,955 [    INFO] [69/76] sourcedata/sub-NP02/ecephys/sub-NP02_ecephys.json: OK
+2026-12-15 02:34:18,999 [    INFO] [70/76] sourcedata/sub-NP02/ecephys/sub-NP02_space-PaxinosWatson_electrodes.json: OK
+2026-12-15 02:34:19,044 [    INFO] [71/76] sourcedata/sub-NP02/ecephys/sub-NP02_probes.tsv: OK
+2026-12-15 02:34:19,087 [    INFO] [72/76] sourcedata/sub-NP02/ecephys/sub-NP02_space-PaxinosWatson_coordsystem.json: OK
+2026-12-15 02:34:19,129 [    INFO] [73/76] sourcedata/sub-NP02/ecephys/sub-NP02_channels.tsv: OK
+2026-12-15 02:34:22,985 [    INFO] [74/76] sourcedata/sub-NP02/ecephys/sub-NP02_ecephys.nwb: OK
+2026-12-15 02:34:35,770 [    INFO] [75/76] derivatives/kilosort4-4.1.3/sub-NP06/ses-20250910/sub-NP06_ses-20250910_ecephys.nwb: 1 issue
+2026-12-15 02:34:38,512 [    INFO] [76/76] derivatives/bombcell-0.72/sub-NP06/ses-20250910/sub-NP06_ses-20250910_ecephys.nwb: 1 issue
+2026-12-15 02:34:38,514 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 93
+By severity:
+  ERROR: 6
+  WARNING: 1
+  HINT: 10
+  INFO: 76
+By validator:
+  dandi: 77
+  bids-validator-deno: 14
+  nwbinspector: 2
+By standard:
+  DANDI-LAYOUT: 77
+  BIDS: 14
+  N/A: 2
+2026-12-15 02:34:38,514 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.33.48Z-4090.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-15 02:34:39,175 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.34.39Z-8714.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001765/001765/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001765/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-15T02:34:40+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001765 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001765 --output ./derivatives bash './code/run.sh' '.' '001765' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001765/draft/dandiset.yaml?versionId=cT7MH9q.TNI8Pbvo1R7TQ_.jsOmd867s'
+Log files location: ./logs/duct_
+Wall Clock Time: 56.261 sec
+Memory Peak Usage (RSS): 700.7 MB
+Memory Average Usage (RSS): 360.7 MB
+Virtual Memory Peak Usage (VSZ): 1.1 TB
+Virtual Memory Average Usage (VSZ): 42.5 GB
+Memory Peak Percentage: 4.00%
+Memory Average Percentage: 1.96%
+CPU Peak Usage: 413.20%
+Average CPU Usage: 46.02%
+
